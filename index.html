@@ -16,7 +16,7 @@ button{width:100%;padding:16px;border-radius:12px;color:white;border:none;font-s
 button:disabled{background:#999 !important;cursor:not-allowed;}
 #tip{margin-top:20px;font-size:14px}
 </style>
-<title>NewEra 空投</title>
+<title>BGAI 空投</title>
 </head>
 <body>
 <div class="box">
@@ -29,7 +29,7 @@ button:disabled{background:#999 !important;cursor:not-allowed;}
   <div class="info-item">空投活动状态：<span id="expireStatus">--</span></div>
 
   <button id="claim" disabled>领取空投</button>
-  <button id="burn" disabled>销毁合约剩余NewEra（仅过期可用）</button>
+  <button id="burn" disabled>销毁合约剩余BGAI（仅过期可用）</button>
   <div id="tip"></div>
 </div>
 
@@ -172,7 +172,7 @@ btnBurn.onclick = async () => {
     tip.innerText = "❌ 失败：" + e.message.substr(0, 60);
   }
 
-  btnBurn.innerText = "销毁合约剩余NewEra（仅过期可用）";
+  btnBurn.innerText = "销毁合约剩余BGAI（仅过期可用）";
 };
 
 // 自动连接钱包加载数据
